@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Little Bean Cafe is a pretend coffee shop website made by a student with HTML, CSS, Bootstrap and JavaScript.">
+  <meta name="robots" content="noindex">
+  <title>Little Bean Cafe</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand font-weight-bold" href="#">Little Bean Cafe</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#story">Our story</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+          <li class="nav-item ml-lg-2">
+            <button id="themeBtn" class="btn btn-sm btn-outline-secondary">Night</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <p id="greeting" class="text-uppercase small muted-text mb-2">Welcome to Little Bean Cafe.</p>
+          <h1 class="display-4 font-weight-bold mb-3">Fresh coffee, warm snacks and a <u>seat for you</u></h1>
+          <p class="lead muted-text mb-4">Mia and Leo run a small neighbourhood cafe. Read our story, pick something from the menu and send us your order. (A pretend cafe, built by a student.)</p>
+          <div>
+            <a href="#menu" class="btn btn-primary px-4 py-2 mr-2">See the menu</a>
+            <a href="#order" class="btn btn-outline-secondary px-4 py-2">Order now</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img src="images/cafe-hero.jpg" onerror="this.src='https://unsplash.com'" alt="Inside Little Bean Cafe" class="img-fluid rounded shadow">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="py-5 section-border">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-3">
+          <span class="text-uppercase small muted-text">About</span>
+        </div>
+        <div class="col-md-9">
+          <h2 class="h3 mb-4">We make small, friendly drinks and snacks for people who need a quiet minute. Everything is made fresh each morning and served with a smile.</h2>
+          <div class="row mt-2">
+            <div class="col-md-4 mb-3">
+              <h3 class="h6 font-weight-bold">Warm welcome</h3>
+              <p class="small muted-text">A cafe where every visitor feels like a regular, whether you stay for an hour or grab a quick cup on the way to school.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+              <h3 class="h6 font-weight-bold">Fresh daily</h3>
+              <p class="small muted-text">Pastries arrive every morning, still warm in the basket, and our coffee beans are roasted in small batches locally.</p>
+            </div>
+            <div class="col-md-4 mb-3">
+              <h3 class="h6 font-weight-bold">Slow brew</h3>
+              <p class="small muted-text">Our cold brew steeps for twelve hours, so we start it the evening before.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Story Section -->
+  <section id="story" class="py-5 section-border">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-3">
+          <span class="text-uppercase small muted-text">Our Story</span>
+        </div>
+        <div class="col-md-9">
+          <h2 class="h3 mb-4">How we got here</h2>
+          <div class="timeline pl-4 ml-2">
+            <div class="mb-4">
+              <span class="badge badge-secondary mb-1">Step 1</span>
+              <h3 class="h6 font-weight-bold">A tiny cart</h3>
+              <p class="small muted-text">Mia and her friend Leo started with one cart and one coffee machine. They wanted a place where neighbours could stop for five quiet minutes.</p>
+            </div>
+            <div class="mb-4">
+              <span class="badge badge-secondary mb-1">Step 2</span>
+              <h3 class="h6 font-weight-bold">A real shop</h3>
+              <p class="small muted-text">Neighbours kept coming back, so Mia and Leo opened a small shop on the corner.</p>
+            </div>
+            <div class="mb-4">
+              <span class="badge badge-secondary mb-1">Step 3</span>
+              <h3 class="h6 font-weight-bold">Snacks from the oven</h3>
+              <p class="small muted-text">Leo started baking muffins and croissants every morning before sunrise.</p>
+            </div>
+            <div>
+              <span class="badge badge-secondary mb-1">Step 4</span>
+              <h3 class="h6 font-weight-bold">This website</h3>
+              <p class="small muted-text">Customers asked for a menu they could read at home. The first page showed nothing when someone pressed Hot, because the code had a spelling mistake. We fixed it, and now the page works on a phone too.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section (Step 1a & Step 3) -->
+  <section id="menu" class="py-5 section-border">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-3">
+          <span class="text-uppercase small muted-text">Menu</span>
+        </div>
+        <div class="col-md-9">
+          <h2 class="h3 mb-1">What we serve</h2>
+          <p class="small muted-text mb-3">All prices are in US dollars (USD $).</p>
+
+          <!-- Step 1a: Filter Buttons -->
+          <div id="filters" class="mb-4">
+            <button class="active" onclick="filterMenu('all', this)">All</button>
+            <button onclick="filterMenu('hot', this)">Hot</button>
+            <button onclick="filterMenu('cold', this)">Cold</button>
+            <button onclick="filterMenu('snacks', this)">Snacks</button>
+          </div>
+
+          <!-- Menu Grid -->
+          <div id="grid" class="row filter-all">
+            <!-- Item 1 -->
+            <div class="col-md-6 mb-4 project-item hot">
+              <div class="card h-100 cafe-card">
+                <img src="images/cappuccino.jpg" onerror="this.src='https://unsplash.com'" class="card-img-top" alt="Cappuccino">
+                <div class="card-body">
+                  <div class="small muted-text mb-1">HOT • $4.00 USD</div>
+                  <h3 class="h5 card-title">Cappuccino</h3>
+                  <p class="card-text small muted-text">One shot of espresso, hot milk and a thick cap of foam. A classic for slow mornings.</p>
+                  <button class="btn btn-sm btn-outline-secondary" data-toggle="modal" data-target="#itemModal" data-desc="Made with freshly ground dark-roast espresso beans, steamed whole or oat milk, and velvety microfoam. ($4.00 USD)" onclick="showDetails(this)">Read more</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="col-md-6 mb-4 project-item hot">
+              <div class="card h-100 cafe-card">
+                <img src="images/hot-chocolate.jpg" onerror="this.src='https://unsplash.com'" class="card-img-top" alt="Hot Chocolate">
+                <div class="card-body">
+                  <div class="small muted-text mb-1">HOT • $4.25 USD</div>
+                  <h3 class="h5 card-title">Hot Chocolate</h3>
+                  <p class="card-text small muted-text">Melted dark chocolate, warm milk and whipped cream. No coffee, so it is just right for kids.</p>
+                  <button class="btn btn-sm btn-outline-secondary" data-toggle="modal" data-target="#itemModal" data-desc="Rich 70% dark chocolate melted into steamed milk and topped with house-whipped vanilla cream. ($4.25 USD)" onclick="showDetails(this)">Read more</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col-md-6 mb-4 project-item snacks">
+              <div class="card h-100 cafe-card">
+                <img src="images/croissant.jpg" onerror="this.src='https://unsplash.com'" class="card-img-top" alt="Butter Croissant">
+                <div class="card-body">
+                  <div class="small muted-text mb-1">SNACK • $3.50 USD</div>
+                  <h3 class="h5 card-title">Butter Croissant</h3>
+                  <p class="card-text small muted-text">Crisp on the outside, soft and warm inside. Baked fresh this morning.</p>
+                  <button class="btn btn-sm btn-outline-secondary" data-toggle="modal" data-target="#itemModal" data-desc="Flaky laminated French-style pastry baked every morning at 6:00 AM with cultured butter. ($3.50 USD)" onclick="showDetails(this)">Read more</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="col-md-6 mb-4 project-item snacks">
+              <div class="card h-100 cafe-card">
+                <img src="images/muffin.jpg" onerror="this.src='https://unsplash.com'" class="card-img-top" alt="Blueberry Muffin">
+                <div class="card-body">
+                  <div class="small muted-text mb-1">SNACK • $3.75 USD</div>
+                  <h3 class="h5 card-title">Blueberry Muffin</h3>
+                  <p class="card-text small muted-text">A big muffin full of blueberries with a crunchy sugar top.</p>
+                  <button class="btn btn-sm btn-outline-secondary" data-toggle="modal" data-target="#itemModal" data-desc="Bursting with wild blueberries, a hint of lemon zest, and a golden raw-sugar crumble topping. ($3.75 USD)" onclick="showDetails(this)">Read more</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="col-md-6 mb-4 project-item cold">
+              <div class="card h-100 cafe-card">
+                <img src="images/iced-coffee.jpg" onerror="this.src='https://unsplash.com'" class="card-img-top" alt="Iced Coffee">
+                <div class="card-body">
+                  <div class="small muted-text mb-1">COLD • $4.25 USD</div>
+                  <h3 class="h5 card-title">Iced Coffee</h3>
+                  <p class="card-text small muted-text">Strong coffee poured over ice with a splash of milk. Cool, sweet and really crisp.</p>
+                  <button class="btn btn-sm btn-outline-secondary" data-toggle="modal" data-target="#itemModal" data-desc="Freshly brewed coffee chilled over ice cubes with your choice of milk and light simple syrup. ($4.25 USD)" onclick="showDetails(this)">Read more</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="col-md-6 mb-4 project-item cold">
+              <div class="card h-100 cafe-card">
+                <img src="images/cold-brew.jpg" onerror="this.src='https://unsplash.com'" class="card-img-top" alt="Cold Brew">
+                <div class="card-body">
+                  <div class="small muted-text mb-1">COLD • $4.50 USD</div>
+                  <h3 class="h5 card-title">Cold Brew</h3>
+                  <p class="card-text small muted-text">Coffee steeped in cold water for twelve hours. Smooth, dark and full-bodied.</p>
+                  <button class="btn btn-sm btn-outline-secondary" data-toggle="modal" data-target="#itemModal" data-desc="Coarse-ground beans steeped in cold filtered water for 12 hours for a low-acid, chocolatey finish. ($4.50 USD)" onclick="showDetails(this)">Read more</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="py-5 section-border">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 mb-3">
+          <span class="text-uppercase small muted-text">Order</span>
+        </div>
+        <div class="col-md-9">
+          <h2 class="h3 mb-2">Send us your order</h2>
+          <p class="small muted-text mb-4"><strong>How it works:</strong> Fill in the form and press Send order. Your email app opens with your order ready. Press send there and we receive it. The page never saves what you type, and there is no payment on this site.</p>
+
+          <form id="form" class="col-lg-6 pl-0" novalidate>
+            <div class="form-group">
+              <label for="name" class="label">Name</label>
+              <input class="form-control" id="name">
+              <div class="invalid-feedback">Enter at least 2 letters.</div>
+            </div>
+            <div class="form-group">
+              <label for="email" class="label">Email</label>
+              <input class="form-control" id="email">
+              <div class="invalid-feedback">Enter a valid email address.</div>
+            </div>
+            <div class="form-group">
+              <label for="message" class="label">Your order</label>
+              <textarea class="form-control" id="message" rows="4"></textarea>
+              <div class="invalid-feedback">Write at least 10 characters, for example: 1 cappuccino and 1 croissant.</div>
+            </div>
+            <button class="btn btn-primary">Send order</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 section-border text-center small muted-text">
+    <div class="container">
+      © 2026 Little Bean Cafe. A pretend cafe built with HTML, CSS, Bootstrap and JavaScript.
+    </div>
+  </footer>
+
+  <!-- Step 3a: Pop-up Modal -->
+  <div class="modal fade" id="itemModal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitle"></h5>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImg" src="" alt="" class="img-fluid mb-3 rounded">
+          <p id="modalDesc" class="mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://jquery.com"></script>
+  <script src="https://jsdelivr.net"></script>
+  <script src="script.js"></script>
+</body>
+</html>
